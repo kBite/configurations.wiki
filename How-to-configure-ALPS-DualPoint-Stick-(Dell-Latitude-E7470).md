@@ -2,7 +2,7 @@
 
 In this guide I will cover configuration of the ALPS DualPoint Stick which is used mostly by Dell notebooks.
 
-There are some limitations to this guide: Suggested values are solely tested with **Dell Latitude E7470** running **Ubuntu 16.04** with **xf86-input-evdev** [[1](https://en.wikipedia.org/wiki/Evdev)]. Also I won't go into depth. I will mostly link to references so you can read them yourself and adjust your configuration accordingly.  
+There are some limitations to this guide: Suggested values are solely tested with **Dell Latitude E7470** running **Ubuntu 16.04** with **xf86-input-evdev** [[1](https://en.wikipedia.org/wiki/Evdev)]. Also I won't go into depth. I will mostly link to references so you can read them yourself and adjust your configuration accordingly.
 
 At first you have to check which input driver is installed. Ubuntu ships **xf86-input-evdev** as **xserver-xorg-input-evdev** and **xserver-xorg-input-evdev-hwe-16.04**.
 
